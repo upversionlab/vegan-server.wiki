@@ -8,3 +8,8 @@ Then, the database itself:
 ```
 $ createdb -U postgres -E utf-8 -O vegan vegandb
 ```
+
+Finally, run the database migrations:
+```
+$ mvn flyway:migrate
+```
