@@ -1,7 +1,9 @@
 First, create the database user:
 ```
 $ createuser -U postgres -D -R -S -E -P vegan
-# Password: v3g4n
+# Password for the new Role: v3g4n
+# Enter it again: v3g4n
+# Password: <your_own_password>
 ```
 
 Then, the database itself:
